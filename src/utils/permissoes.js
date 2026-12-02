@@ -77,6 +77,11 @@ export const CATALOGO_ABAS = [
     ],
   },
   {
+    chave: "gestaoContas",
+    label: "📒 Gestão de Contas",
+    rota: "/gestao-contas",
+  },
+  {
     chave: "compras",
     label: "🛒 Compras",
     rota: "/compras",
@@ -145,6 +150,7 @@ export const PERMISSOES_PADRAO_POR_ROLE = {
     "produtos",
     "financeiro",
     "financeiro.machinePay",
+    "gestaoContas",
     "machinePay",
     "machinePay.valores",
     "machinePay.extrato",

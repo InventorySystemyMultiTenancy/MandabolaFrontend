@@ -86,6 +86,7 @@ export function Navbar() {
       links.push({ to: "/conferencia", label: "🎯 Conferência" });
       links.push({ to: "/compras", label: "🛒 Compras" });
       links.push({ to: "/financeiro", label: "💰 Financeiro" });
+      links.push({ to: "/gestao-contas", label: "📒 Gestão de Contas" });
       links.push({ to: "/machine-pay", label: "📡 Machine Pay" });
     }
     if (isAdmin) {
